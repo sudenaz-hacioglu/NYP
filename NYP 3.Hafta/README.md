@@ -2,21 +2,35 @@ NYP - 3. Hafta
 
 Hafta Hakkında
 
-Bu klasör, Nesne Yönelimli Programlama (NYP) dersi kapsamında 3. hafta yapılan çalışmaları ve uygulamaları içermektedir.
+Bu hafta C# ile cihaz yönetimi ve bildirim servisi üzerine çalışmalar yapılmıştır.
 
-Amaç
+Tasarım Soruları
 
-Bu haftaki çalışmaların amacı, derste ele alınan konuları uygulamalar üzerinden pekiştirmek ve C# programlama becerilerini geliştirmektir.
+1. CihazYoneticisi neden oluşturuldu?
 
-İçerik
+Cihazlarla ilgili işlemleri tek bir sınıfta toplamak, kod tekrarını önlemek ve yönetimi kolaylaştırmak amacıyla oluşturulmuştur.
 
-Bu klasörde 3. haftaya ait ders kapsamında hazırlanan kod dosyaları ve uygulamalar bulunmaktadır.
+2. CihazYoneticisi neden doğrudan KonsolBildirimServisine bağlı değildir?
+
+Sınıflar arasındaki bağımlılığı azaltmak ve gevşek bağlılık sağlamak amacıyla doğrudan bağlantı kurulmamıştır. Böylece bildirim servisi değiştirildiğinde CihazYoneticisi’nin değiştirilmesine gerek kalmaz.
+
+3. Bildirim servisi neden constructor üzerinden verilmektedir?
+
+Bağımlılık enjeksiyonu (Dependency Injection) kullanılarak farklı bildirim servislerinin kolayca kullanılabilmesi ve kodun test edilebilirliğinin artırılması amaçlanmıştır.
+
+Kullanılan SOLID Prensipleri
+
+* SRP (Tek Sorumluluk Prensibi): Her sınıfın tek bir sorumluluğa sahip olmasını sağlar.
+* OCP (Açık/Kapalı Prensibi): Mevcut kodu değiştirmeden yeni özellikler eklenmesini sağlar.
+* LSP (Liskov Yerine Geçme Prensibi): Alt sınıfların üst sınıfların yerine sorunsuz kullanılmasını sağlar.
+* ISP (Arayüz Ayrımı Prensibi): Gereksiz metotların sınıflara uygulanmasını önler.
+* DIP (Bağımlılıkların Tersine Çevrilmesi Prensibi): Sınıfların somut sınıflar yerine soyutlamalara bağlı olmasını sağlar.
 
 Kullanılan Teknolojiler
 
 * C#
 * Visual Studio
 
-Not
+Amaç
 
-Çalışmalar, Nesne Yönelimli Programlama dersi kapsamında öğrenme ve pratik yapma amacıyla hazırlanmıştır.
+Nesne yönelimli programlama prensiplerini uygulamak, sınıflar arasındaki bağımlılıkları azaltmak ve daha düzenli, geliştirilebilir bir yazılım yapısı oluşturmaktır.
