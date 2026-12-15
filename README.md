@@ -36,3 +36,10 @@ Nesne Yönelimli Programlama (NYP) dersi kapsamında haftalar içinde geliştiri
    * **ID: 3** – Güvenlik Sistemi (Kapalı)
 
 ## Uygulama Ekran Görüntüleri
+<img width="1680" height="821" alt="NYP_final6" src="https://github.com/user-attachments/assets/0c91869c-22e5-4442-8cc5-3bf8b61712a9" />
+<img width="1767" height="836" alt="NYP_final5" src="https://github.com/user-attachments/assets/9bbeeb9f-4685-4c0e-b7f4-06b97474afc4" />
+<img width="1917" height="927" alt="NYP_final4" src="https://github.com/user-attachments/assets/4e662af8-f71c-4930-b6f2-0d999232d7d4" />
+<img width="1527" height="776" alt="NYP_final3" src="https://github.com/user-attachments/assets/c1a61fab-8c76-4076-93c4-8935ba5a9440" />
+<img width="1917" height="902" alt="NYP_final2" src="https://github.com/user-attachments/assets/5b9f8f66-2e3c-4ca8-9521-a01283944b85" />
+<img width="1880" height="876" alt="NYP_final1" src="https://github.com/user-attachments/assets/d64c650d-3a05-4b10-b108-4fa895996a05" />
+<img width="1902" height="981" alt="NYP_final" src="https://github.com/user-attachments/assets/9058457d-b021-4d39-8e95-adcd991a08b8" />
